@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/${POSTGRES_DB:gatewayx}
+    username: ${DB_USERNAME:gatewayx}
+    password: ${DB_PASSWORD:gatewayx}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery-server:8761/eureka/
+
+jwt:
+  secret: ${JWT_SECRET:default-dev-secret-must-be-at-least-32-characters-long}

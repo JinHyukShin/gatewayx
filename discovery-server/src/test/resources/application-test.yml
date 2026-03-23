@@ -1,0 +1,11 @@
+server:
+  port: 0
+
+eureka:
+  client:
+    enabled: false
+
+logging:
+  level:
+    root: DEBUG
+    com.gatewayx.discovery: DEBUG

@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/${POSTGRES_DB:gatewayx}
+    username: ${DB_USERNAME:gatewayx}
+    password: ${DB_PASSWORD:gatewayx}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery-server:8761/eureka/
